@@ -128,6 +128,14 @@ after splits, split up to four hands, late surrender, insurance, and a cut card 
 and the chart in the rules. `node games/blackjack/sim.mjs 600000` plays basic strategy and
 reports the house edge (about 0.3% for the default rules).
 
+### War
+
+The classic for 2-4 players (people or computer). Each person flips with a button or their own
+key, so several can race at one keyboard; auto-play flips for everyone. Classic wars (3 down,
+1 up) or short wars (1 down), and a quick mode that ends after 100 or 250 battles. Won cards
+are shuffled under the winner's pile by default: `node games/war/sim.mjs 3000` shows why (in
+fixed order, 44% of two-player games never finish).
+
 ## Local development
 
 Any static server works:

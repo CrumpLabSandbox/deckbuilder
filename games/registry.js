@@ -159,4 +159,17 @@ export const GAMES = [
     length: 'any',
     status: 'playable',
   },
+  {
+    slug: 'war',
+    title: 'War',
+    tagline: 'Flip, compare, and when it ties: war!',
+    description:
+      'The classic for 2-4 players, people or computer. Race your friends at one keyboard with your ' +
+      'own flip keys, or switch on auto-play and watch the battle unfold. Classic or short wars, and ' +
+      'a quick mode that ends after a set number of battles.',
+    tags: ['2-4 players', 'classic', 'family', 'auto-play'],
+    players: '2-4',
+    length: '5-20 min',
+    status: 'playable',
+  },
 ];
