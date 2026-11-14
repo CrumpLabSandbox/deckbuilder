@@ -136,6 +136,15 @@ key, so several can race at one keyboard; auto-play flips for everyone. Classic 
 are shuffled under the winner's pile by default: `node games/war/sim.mjs 3000` shows why (in
 fixed order, 44% of two-player games never finish).
 
+### Hearts
+
+Standard four-player Hearts: pass three cards left, right, across, then hold; the 2♣ leads; no
+points on the first trick; hearts must be broken before they are led; hearts are 1 point and the
+Q♠ 13; shooting the moon gives everyone else 26; game to 100 (or 50), lowest wins. Optional
+J♦ -10 variant. Seats are people (with pass screens) or bots: easy plays any legal card, normal
+plays sound habits, hard samples the hidden hands and plays them out. `node games/hearts/sim.mjs 200`
+checks every hand's points add up and compares the levels.
+
 ## Local development
 
 Any static server works:

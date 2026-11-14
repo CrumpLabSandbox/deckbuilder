@@ -172,4 +172,17 @@ export const GAMES = [
     length: '5-20 min',
     status: 'playable',
   },
+  {
+    slug: 'hearts',
+    title: 'Hearts',
+    tagline: 'Dodge the hearts and the queen of spades, or shoot the moon.',
+    description:
+      'The classic four-player trick-taker with passing, broken hearts and shooting the moon. Fill ' +
+      'the seats with people sharing one device or with easy, normal or hard bots. A Hint button ' +
+      'shows what the hard bot would play.',
+    tags: ['4 players', 'classic', 'trick-taking', 'bots', 'hot-seat'],
+    players: '4',
+    length: '20-30 min',
+    status: 'playable',
+  },
 ];
