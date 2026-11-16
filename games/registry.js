@@ -185,4 +185,18 @@ export const GAMES = [
     length: '20-30 min',
     status: 'playable',
   },
+  {
+    slug: 'potluck',
+    title: 'Potluck',
+    tagline: 'Bring a dish, refuse a dish, and beware the Mystery Casserole.',
+    description:
+      'An original five-minute bluffing warm-up for 3 to 6. Everyone secretly brings a dish and ' +
+      'refuses one. Refusing a Treat costs you its number; eating the only Mystery Casserole costs ' +
+      'you 3 if you are richer than its cook, and two Casseroles in one round backfire. Six cards ' +
+      'each, a one-minute teach, and printable rules for playing at the table.',
+    tags: ['3-6 players', 'original', 'bluffing', 'warm-up', 'bots', 'hot-seat'],
+    players: '3-6',
+    length: '5-10 min',
+    status: 'playable',
+  },
 ];

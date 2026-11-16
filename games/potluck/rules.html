@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Potluck rules</title>
+  <style>
+    body { font-family: Georgia, "Times New Roman", serif; max-width: 760px; margin: 0 auto; padding: 24px 20px 48px; color: #111; background: #fff; line-height: 1.4; }
+    h1 { margin: 0 0 2px; font-size: 2rem; } .sub { color: #555; margin: 0 0 16px; font-style: italic; }
+    h2 { font-size: 1.1rem; margin: 16px 0 6px; border-bottom: 1px solid #ccc; padding-bottom: 2px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.95rem; } th, td { text-align: left; padding: 4px 6px; border-bottom: 1px solid #ddd; vertical-align: top; } th { background: #f3f0e8; }
+    ol, ul { margin: 4px 0 4px 20px; padding: 0; } li { margin: 3px 0; }
+    .box { border: 2px solid #111; border-radius: 8px; padding: 10px 14px; margin: 10px 0; }
+    .nav { font-family: system-ui, sans-serif; font-size: 0.85rem; margin-bottom: 12px; }
+    @media print { .nav { display: none; } body { padding: 0; } }
+  </style>
+</head>
+<body>
+  <div class="nav"><a href="./">← Play in the browser</a> · <a href="../../">The Deckhouse</a> · <a href="#" onclick="window.print();return false;">Print</a></div>
+  <h1>Potluck</h1>
+  <p class="sub">A bluffing warm-up. 3 to 6 players (best with 4 to 6), five to ten minutes, one-minute teach.</p>
+
+  <div class="box">
+    <b>The whole game in four sentences.</b> Everyone brings a dish face down, then points at one dish they refuse.
+    Refuse a Treat and you pay its number for missing out. Eat the only Mystery Casserole and you pay its cook 3, if you are richer
+    than the cook; two Casseroles in one round backfire. Five rounds, the last one counts double, most chips left wins.
+  </div>
+
+  <h2>What you need</h2>
+  <ul>
+    <li>Each player: six cards, <b>Treats 1, 2, 3, 4, 5</b> and one <b>Mystery Casserole</b>.</li>
+    <li><b>30 chips</b> each, or a score pad with everyone starting at 30.</li>
+  </ul>
+  <p><b>With ordinary playing cards:</b> give each player an Ace, 2, 3, 4, 5 (the Treats; Ace is 1) and a King (the Casserole). Suits do not matter. One pack covers four players; use a second pack for five or six.</p>
+
+  <h2>A round</h2>
+  <ol>
+    <li><b>Bring a dish.</b> Everyone picks one card from their hand and puts it face down in front of them.</li>
+    <li><b>Refuse a dish.</b> On the count of three, everyone points at one other player. You refuse that player's dish and eat all the others.</li>
+    <li><b>Lift the lids.</b> Turn all the dishes face up. Settle any Casserole first, then the Treats.</li>
+  </ol>
+  <table>
+    <tr><th>What turned up</th><th>What happens</th></tr>
+    <tr><td><b>Exactly one Casserole</b></td><td>Every player who ate it <b>and has more chips than its cook</b> pays the cook <b>3</b>. Everyone else is unharmed.</td></tr>
+    <tr><td><b>Two or more Casseroles</b></td><td>Too many cooks! Nobody is robbed. Each of those cooks pays <b>1</b> to every player who ate theirs.</td></tr>
+    <tr><td><b>You refused a Treat</b></td><td>You missed out. Pay its number to the bank. Eating a Treat costs nothing.</td></tr>
+  </table>
+  <p>So each player only has to look at two things: the dish they pointed at, and whether a Casserole got them. Served cards stay face up in front of their cook for the rest of the game, so everyone can see who still holds a Casserole and which Treats are left.</p>
+
+  <h2>The end</h2>
+  <p>Play <b>five rounds</b>. In the <b>fifth round everything is doubled</b>: a refused Treat costs twice its number, and a lone Casserole costs 6. You have six cards and five rounds, so one card is never served. Most chips left wins; ties share the win.</p>
+
+  <h2>Small print</h2>
+  <ul>
+    <li>Nobody is richer than anybody in round 1, so a round-1 Casserole cannot rob anyone. Use the first round to teach.</li>
+    <li>A tie in chips with the cook is safe. Only players with strictly more chips pay.</li>
+    <li>Chip counts are public. Count them before you choose.</li>
+    <li>If you cannot pay in full, pay what you have.</li>
+  </ul>
+
+  <h2>Things to chew on</h2>
+  <ul>
+    <li>You get one refusal. The player to fear is someone poorer than you who still holds the Casserole.</li>
+    <li>The leader is the one everyone can rob. Sitting just behind makes every dish safe to eat.</li>
+    <li>A refusal is never free. If you expect the leaders to refuse you, serve a 5 and make them pay for it.</li>
+    <li>The obvious moment to spring the Casserole is the moment someone else springs theirs.</li>
+    <li>You never have to serve it. Just holding it makes richer players spend refusals on you.</li>
+  </ul>
+
+  <h2>What the test games showed</h2>
+  <p>Thousands of computer games were played while tuning the numbers. With 4 to 6 players, about three rounds in ten have a lone Casserole and one or two in ten have too many cooks. The leader going into the last round wins about three games in four, and a player in the bottom half comes back to win roughly one game in seven. A player who refuses at random, who always springs the Casserole at the first chance, or who never serves it at all, wins less than their fair share. With 3 players the Casserole shows up less often and the game is quieter.</p>
+</body>
+</html>

@@ -145,6 +145,20 @@ J♦ -10 variant. Seats are people (with pass screens) or bots: easy plays any l
 plays sound habits, hard samples the hidden hands and plays them out. `node games/hearts/sim.mjs 200`
 checks every hand's points add up and compares the levels.
 
+### Potluck
+
+An original bluffing warm-up for 3 to 6 players, about five minutes. Everyone holds Treats 1 to 5
+and one Mystery Casserole, and starts with 30 chips. Each of five rounds, everyone secretly serves
+one dish and refuses one other player's dish. Refusing a Treat costs its number. A lone Casserole
+takes 3 from every eater who had more chips than its cook; two or more in one round backfire and
+each cook pays 1 to their eaters. The last round counts double. `rules.html` is a printable sheet,
+including how to play with ordinary cards.
+
+The numbers were chosen by simulation. `node games/potluck/sim.mjs eq` searches for Casserole
+timing at which no round is better than another (that table drives the bots), and
+`node games/potluck/sim.mjs report` prints how often each kind of round happens, how often the
+leader holds on, and how a player who refuses at random or mistimes the Casserole fares.
+
 ## Local development
 
 Any static server works:
