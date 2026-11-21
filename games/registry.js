@@ -212,4 +212,17 @@ export const GAMES = [
     length: '10-30 min',
     status: 'playable',
   },
+  {
+    slug: 'mexicantrain',
+    title: 'Mexican Train',
+    tagline: 'Build your domino train and hop onto everyone else’s.',
+    description:
+      'The dominoes game. Every train runs out from the engine double; play on your own, on the ' +
+      'shared Mexican Train, or on any train whose owner got stuck. Doubles play again and must ' +
+      'be covered. Play against one to five bots with a double-nine or double-twelve set.',
+    tags: ['2-6 players', 'classic', 'dominoes', 'bots'],
+    players: '1 + bots',
+    length: '10-40 min',
+    status: 'playable',
+  },
 ];

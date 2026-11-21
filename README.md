@@ -166,6 +166,14 @@ button rules, minimum raises, all-ins and side pots, and names every hand. Bots 
 chance of winning by dealing out random futures and compare it with the price of the call. This
 game has no `sim.mjs` and is not part of the deploy sanity check.
 
+### Mexican Train
+
+Dominoes for one person against one to five bots, with a double-nine or double-twelve set and a
+choice of how many rounds to play. One tile per turn; a player who cannot play draws one, and if
+still stuck their train opens to everyone. Doubles play again and must be covered before any
+other play. The house rules used are listed in the in-game rules. No `sim.mjs`; not part of the
+deploy sanity check.
+
 ## Local development
 
 Any static server works:
