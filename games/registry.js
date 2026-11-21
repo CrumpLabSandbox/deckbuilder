@@ -199,4 +199,17 @@ export const GAMES = [
     length: '5-10 min',
     status: 'playable',
   },
+  {
+    slug: 'poker',
+    title: 'Texas Hold’em',
+    tagline: 'No-limit poker against the bots.',
+    description:
+      'Two cards each, five on the table, best five-card hand wins. Play no-limit Hold’em against ' +
+      'one to five bots with blinds that rise, side pots, a bet slider with pot-size shortcuts, ' +
+      'and a note on the price of every call. The rules include the hand rankings.',
+    tags: ['2-6 players', 'classic', 'betting', 'bots'],
+    players: '1 + bots',
+    length: '10-30 min',
+    status: 'playable',
+  },
 ];

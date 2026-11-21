@@ -1,0 +1,63 @@
+body { background: radial-gradient(1000px 500px at 50% -100px, #1f3a2c 0%, var(--bg) 65%); }
+.app { max-width: 1200px; margin: 0 auto; padding: 12px 16px 48px; }
+.status { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.status b { font-family: var(--font-display); font-size: 1.15rem; }
+.main { display: grid; grid-template-columns: 1fr 290px; gap: 14px; }
+@media (max-width: 980px) { .main { grid-template-columns: 1fr; } }
+.small { font-size: 0.8rem; } .good { color: var(--good); }
+section.panel { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; }
+section.panel h3 { margin: 0 0 8px; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+
+.felt { background: radial-gradient(ellipse at center, #23684a 0%, #174531 75%); border: 6px solid #3a2a1c; border-radius: 28px; padding: 16px; display: flex; flex-direction: column; gap: 14px; align-items: center; }
+.seats { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; width: 100%; }
+.seat { position: relative; background: rgba(10,14,18,0.72); border: 2px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 8px 10px; min-width: 132px; display: flex; flex-direction: column; gap: 5px; align-items: center; }
+.seat.mine { min-width: 240px; }
+.seat.acting { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(240,179,91,0.3); }
+.seat.won { border-color: var(--good); box-shadow: 0 0 0 3px rgba(127,209,139,0.3); }
+.seat.dim { opacity: 0.5; }
+.seat .top { display: flex; justify-content: space-between; gap: 10px; width: 100%; align-items: baseline; }
+.seat .name { font-weight: 600; }
+.seat .btn { display: inline-grid; place-items: center; width: 18px; height: 18px; margin-left: 6px; border-radius: 50%; background: #f4efe2; color: #222; font-size: 0.68rem; font-weight: 700; }
+.seat .chips { font-family: var(--font-display); font-size: 1.1rem; color: var(--accent); }
+.seat .hole { display: flex; gap: 4px; min-height: 58px; }
+.seat.mine .hole { min-height: 96px; }
+.seat .last { font-size: 0.8rem; }
+.seat .handname { font-size: 0.82rem; color: var(--info); text-align: center; }
+.seat .bet { position: absolute; top: -10px; right: -6px; background: var(--accent); color: #1a1205; font-size: 0.72rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; }
+
+.pcard { width: 40px; height: 58px; border-radius: 6px; background: #fbf8f0; color: #16181c; border: 1px solid rgba(0,0,0,0.3); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; box-shadow: 0 2px 5px rgba(0,0,0,0.4); user-select: none; }
+.pcard .r { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; } .pcard .s { font-size: 1.05rem; }
+.pcard.red { color: #c5262b; }
+.pcard.back { background: repeating-linear-gradient(45deg, #7a2430, #7a2430 6px, #8e2f3c 6px, #8e2f3c 12px); }
+.pcard.slot { background: rgba(0,0,0,0.18); border: 2px dashed rgba(255,255,255,0.18); box-shadow: none; }
+.pcard.big, .board .pcard { width: 64px; height: 92px; border-radius: 9px; }
+.pcard.big .r, .board .pcard .r { font-size: 1.8rem; } .pcard.big .s, .board .pcard .s { font-size: 1.6rem; }
+.pcard.win { outline: 3px solid var(--good); transform: translateY(-5px); }
+.middle { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.board { display: flex; gap: 8px; }
+.pot { background: rgba(0,0,0,0.4); padding: 3px 16px; border-radius: 999px; } .pot b { font-family: var(--font-display); font-size: 1.2rem; color: var(--accent); }
+
+.controls, .result { width: 100%; max-width: 640px; background: rgba(10,14,18,0.78); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.controls.idle { text-align: center; }
+.controls .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; justify-content: center; }
+.controls .row > button { padding: 10px 20px; font-size: 1.02rem; }
+.controls .sizing > button { padding: 5px 10px; font-size: 0.82rem; }
+.controls .sizing input[type=range] { flex: 1; min-width: 120px; accent-color: var(--accent); }
+.controls .sizing input[type=number] { width: 86px; font: inherit; color: var(--text); background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; padding: 5px 8px; }
+button.fold:not(:disabled) { border-color: rgba(227,106,106,0.6); }
+.controls .small { text-align: center; }
+.result { flex-direction: row; align-items: center; justify-content: space-between; border: 1px solid var(--accent); flex-wrap: wrap; }
+
+.log { font-size: 0.78rem; max-height: 520px; overflow: auto; color: var(--muted); }
+.log p { margin: 2px 0; } .log p.l-head { color: var(--accent); font-weight: 600; margin-top: 8px; } .log p.l-street { color: var(--info); } .log p.l-raise { color: var(--text); } .log p.l-win { color: var(--good); font-weight: 600; }
+
+.overlay { position: fixed; inset: 0; background: rgba(5,5,8,0.8); display: grid; place-items: center; z-index: 50; padding: 16px; }
+.modal { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px; max-width: 720px; width: 100%; max-height: 92vh; overflow: auto; }
+.modal h2 { margin: 0 0 6px; font-family: var(--font-display); }
+.modal .sub { color: var(--muted); margin: 0 0 14px; }
+.modal .actions { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.modal .rules h4 { margin: 14px 0 4px; color: var(--accent); }
+.modal table.sc { width: 100%; border-collapse: collapse; font-size: 0.92rem; } .modal table.sc td { padding: 4px 6px; border-bottom: 1px solid var(--line); } .modal table.sc td:first-child { font-weight: 600; white-space: nowrap; }
+.opts { display: flex; gap: 10px; flex-wrap: wrap; }
+.opts select { font: inherit; color: var(--text); background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; }
+@media (max-width: 640px) { .pcard.big, .board .pcard { width: 50px; height: 72px; } .pcard.big .r, .board .pcard .r { font-size: 1.4rem; } .seat { min-width: 104px; } .seat.mine .hole { min-height: 74px; } .felt { padding: 10px; border-radius: 18px; } }

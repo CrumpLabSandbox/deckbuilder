@@ -159,6 +159,13 @@ timing at which no round is better than another (that table drives the bots), an
 `node games/potluck/sim.mjs report` prints how often each kind of round happens, how often the
 leader holds on, and how a player who refuses at random or mistimes the Casserole fares.
 
+### Texas Hold'em
+
+No-limit Hold'em for one person against one to five bots. The engine handles blinds, heads-up
+button rules, minimum raises, all-ins and side pots, and names every hand. Bots estimate their
+chance of winning by dealing out random futures and compare it with the price of the call. This
+game has no `sim.mjs` and is not part of the deploy sanity check.
+
 ## Local development
 
 Any static server works:
