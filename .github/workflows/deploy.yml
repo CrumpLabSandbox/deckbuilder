@@ -40,6 +40,7 @@ jobs:
           node games/war/sim.mjs --quick
           node games/hearts/sim.mjs --quick
           node games/potluck/sim.mjs --quick
+          node games/weathervane/sim.mjs --quick
       - uses: actions/configure-pages@v5
         with:
           enablement: true

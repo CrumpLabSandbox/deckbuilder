@@ -174,6 +174,14 @@ still stuck their train opens to everyone. Doubles play again and must be covere
 other play. The house rules used are listed in the in-game rules. No `sim.mjs`; not part of the
 deploy sanity check.
 
+### Weathervane
+
+An original shedding game for 2 to 6 in the Crazy Eights family. Match the weather (Sun, Rain, Snow,
+Wind) or the number; after playing a number you may lay all your others of that number as a front,
+and the last one sets the weather. Each weather has its own special card, and Forecasts are wild.
+One point per card left in hand, fewest points wins. Seats are people (with pass screens) or bots.
+`node games/weathervane/sim.mjs` checks no card is lost and prints round length and starter advantage.
+
 ## Local development
 
 Any static server works:

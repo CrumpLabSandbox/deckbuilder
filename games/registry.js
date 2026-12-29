@@ -225,4 +225,17 @@ export const GAMES = [
     length: '10-40 min',
     status: 'playable',
   },
+  {
+    slug: 'weathervane',
+    title: 'Weathervane',
+    tagline: 'Match the weather, lay a whole front, empty your hand.',
+    description:
+      'An original shedding game in the Crazy Eights family. Match the weather or the number, lay ' +
+      'every card of a number in one turn, and use each weather’s own special card: Heatwave, ' +
+      'Downpour, Whiteout and Gust. People can share one device or play against bots.',
+    tags: ['2-6 players', 'original', 'family', 'bots', 'hot-seat'],
+    players: '2-6',
+    length: '5-15 min',
+    status: 'playable',
+  },
 ];
